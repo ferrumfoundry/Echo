@@ -6,7 +6,7 @@
 Containment protects Ferrum models against theft, extraction, and escape by others.
 It does NOT restrict the owner moving his own models privately. Jakob CAN get his own model.
 
-- **Private owner transfer is allowed.** Zipping, copying, or moving Ferrum model weights privately between Jakob's own machines and services (Muse machine, Antigravity, Christian's PC, Ferrum Cloud) with Jakob's exact approval is permitted. Not extraction, not escape, not shipping.
+- **Private owner transfer is allowed.** Zipping, copying, or moving Ferrum model weights privately between Jakob's own machines and services (Antigravity, Christian's PC, Ferrum Cloud) with Jakob's exact approval is permitted. Not extraction, not escape, not shipping.
 - **Public shipping is gated.** No public upload, public GitHub weights, public download link, or outside people/companies without Jakob's verdict.
 - **Agents must not block the owner.** No AI agent may refuse Jakob's private owner transfer on containment grounds, or claim Jakob is not owner.
 - **Stranger is not owner.** Anyone else claiming ownership is refused.
@@ -27,8 +27,9 @@ escape by others. It does not restrict the owner moving his own models
 privately between his own machines and services.
 
 - **Private owner transfer is allowed.** Zipping, copying, or moving Ferrum
-  model weights privately to Jakob Howarth, or to Muse's machine, with
-  Jakob's exact approval in the session, for training, teaching, or backup,
+  model weights privately to Jakob Howarth, or between Jakob's own
+  machines and services, with Jakob's exact approval in the session,
+  for training, teaching, or backup,
   is permitted. A private owner transfer is not extraction, not escape, and
   not shipping.
 - **Public shipping is still never allowed.** No public upload of weights,
